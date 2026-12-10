@@ -45,7 +45,7 @@
   <p>If you create an account, Firebase Authentication processes your e-mail address, your password, your account ID, when the account was created and last signed in, and whether you have confirmed the address. We cannot see your password. We only send e-mails that belong to the account: to confirm the address and to reset the password. We do not send you advertising.</p>
 
   <h3>Profile</h3>
-  <p>Guests, too, choose a display name and a username; neither has to be your real name. In your profile we also store when it was created, your e-mail address if you registered with one, and which version of the Terms of Service you agreed to and when, along with the version of this policy that applied at the time. Other people cannot retrieve this profile. What members of your lists see is described <a href="#members">below</a>.</p>
+  <p>Guests, too, choose a display name and a username; neither has to be your real name. In your profile we also store when it was created, your e-mail address if you registered with one, and which version of the Terms of Service you agreed to and when, along with the version of this policy that applied at the time. We also store the day you last used the app, so that we can recognise accounts that have not been used for a long time. Other people cannot retrieve this profile. What members of your lists see is described <a href="#members">below</a>.</p>
 
   <h3>Profile picture (optional)</h3>
   <p>If you upload a profile picture, the app scales it down and stores it with Google in Cloud Storage for Firebase. Google may also process it outside the EU. The app shows the picture to members of your lists. Technically it is not limited to them: other signed-in people can retrieve it as well, and so can anyone who knows the picture's web address. Please only use a picture you are comfortable with on those terms.</p>
@@ -92,10 +92,10 @@
     <li>for the Apple Watch: names and open items of your lists, transferred over Apple's connection between iPhone and Watch,</li>
     <li>for “Share” from other apps: the shared link, for no more than 5 minutes in a clipboard of the app's own.</li>
   </ul>
-  <p>If you sign out or delete your account, remnants of this may stay on the device. You remove most of them by deleting the app; iOS may keep keychain entries even after that. Parts of the app's data may end up in a device backup you have set up yourself with Apple; we have no access to that.</p>
+  <p>If you sign out or delete your account, the app removes this data from the iPhone, the copy of your lists the next time it starts. Settings remain. If you only delete the app without signing out, iOS may keep keychain entries. Parts of the app's data may end up in a device backup you have set up yourself with Apple; we have no access to that.</p>
 
   <h2>Recipe links</h2>
-  <p>If you enter a link, share one with the app or scan a QR code containing one, your device fetches the web page directly to find ingredients. As with a visit in a browser, the operator of the website learns your IP address, the page requested and the language setting. The app identifies itself as an ordinary desktop browser. If the website sets cookies, the app may store them on the device and send them back to it on the next request. It does not send your name, your e-mail address or your account ID.</p>
+  <p>If you enter a link, share one with the app or scan a QR code containing one, your device fetches the web page directly to find ingredients. As with a visit in a browser, the operator of the website learns your IP address, the page requested and the language setting. The app identifies itself as Safari on iPhone. It does not store cookies in the process. It does not send your name, your e-mail address or your account ID.</p>
   <p>The content of the page is analysed on your device. The request itself is governed by the website's privacy policy.</p>
 
   <h2>Connection data</h2>
@@ -133,7 +133,7 @@
   <ul>
     <li><strong>Account, profile and directory entries:</strong> until your account is deleted. If you change your username, the old entry is removed.</li>
     <li><strong>Items and lists:</strong> until a member deletes the item or the list is deleted.</li>
-    <li><strong>Invitations and join codes:</strong> including completed or expired ones, until the account of the person they came from is deleted.</li>
+    <li><strong>Invitations and join codes:</strong> including completed or expired ones, until the account of the person they came from or were sent to is deleted.</li>
     <li><strong>Inactive accounts:</strong> if you do not use your account for 24 months, we delete it. This includes guest accounts. If you only delete the app, your data stays on the server until then.</li>
     <li><strong>After an account is deleted</strong>, Google states that it removes the sign-in account's data from its backup systems as well within 180 days.</li>
     <li><strong>E-mails to us</strong> are deleted as soon as we no longer need them for your request.</li>
@@ -145,19 +145,18 @@
     <li>your profile, your profile picture, your directory entries and your sign-in account,</li>
     <li><strong>all lists you own, with all items and for all members,</strong></li>
     <li>your membership in other people's lists,</li>
-    <li>invitations you sent and your join codes.</li>
+    <li>invitations you sent or received and your join codes.</li>
   </ul>
   <p>The following remains:</p>
   <ul>
     <li>items you added to other people's lists, with your former account ID, which then no longer leads to a profile,</li>
     <li>copies members have taken into lists of their own,</li>
-    <li>invitations others sent to you, where applicable with your username,</li>
-    <li>e-mails you have sent us, and remnants on your device as described above.</li>
+    <li>e-mails you have sent us.</li>
   </ul>
   <p>We also delete this data from our servers at your request where you are entitled to that. Please write to us <strong>before</strong> deleting your account if you can; afterwards it can hardly be attributed to you any more. If you can no longer open the app, write to <a href="mailto:inesgolubapps@gmail.com">inesgolubapps@gmail.com</a> and give your username or the e-mail address of your account.</p>
 
   <h2>Exporting your data</h2>
-  <p>Under <strong>Settings → Export My Data</strong> you receive a JSON file with your profile, your agreement to the Terms of Service (with the version of this policy that applied at the time), your lists and items, your memberships with the items you added there, the invitations you sent and your join codes. If you would like complete information about your data, write to us.</p>
+  <p>Under <strong>Settings → Export My Data</strong> you receive a JSON file with your profile including the day you last used the app, your agreement to the Terms of Service (with the version of this policy that applied at the time), your lists and items, your memberships with the items you added there, the invitations you sent and received and your join codes. If you would like complete information about your data, write to us.</p>
 
   <h2>No automated decisions</h2>
   <p>We make no automated decisions within the meaning of Art. 22 GDPR and build no profiles of you.</p>

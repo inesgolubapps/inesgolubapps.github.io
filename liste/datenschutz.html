@@ -45,7 +45,7 @@
   <p>Legst du ein Konto an, verarbeitet Firebase Authentication deine E-Mail-Adresse, dein Passwort, deine Konto-ID, die Zeitpunkte der Kontoerstellung und der letzten Anmeldung und ob du die Adresse bestätigt hast. Dein Passwort können wir nicht einsehen. An deine Adresse gehen nur E-Mails, die zum Konto gehören: zur Bestätigung der Adresse und zum Zurücksetzen des Passworts. Werbung schicken wir dir nicht.</p>
 
   <h3>Profil</h3>
-  <p>Auch als Gast wählst du einen Anzeigenamen und einen Benutzernamen; dein echter Name muss es nicht sein. Im Profil speichern wir außerdem, wann es angelegt wurde, deine E-Mail-Adresse, falls du dich damit registriert hast, sowie welcher Fassung der Nutzungsbedingungen du wann zugestimmt hast und welche Fassung dieser Erklärung dabei galt. Andere Personen können dieses Profil nicht abrufen. Was Mitglieder deiner Listen sehen, steht <a href="#mitglieder">weiter unten</a>.</p>
+  <p>Auch als Gast wählst du einen Anzeigenamen und einen Benutzernamen; dein echter Name muss es nicht sein. Im Profil speichern wir außerdem, wann es angelegt wurde, deine E-Mail-Adresse, falls du dich damit registriert hast, sowie welcher Fassung der Nutzungsbedingungen du wann zugestimmt hast und welche Fassung dieser Erklärung dabei galt. Außerdem speichern wir den Tag, an dem du die App zuletzt benutzt hast, um lange unbenutzte Konten zu erkennen. Andere Personen können dieses Profil nicht abrufen. Was Mitglieder deiner Listen sehen, steht <a href="#mitglieder">weiter unten</a>.</p>
 
   <h3>Profilbild (freiwillig)</h3>
   <p>Lädst du ein Profilbild hoch, verkleinert die App es und speichert es bei Google in Cloud Storage for Firebase. Google kann es dabei auch außerhalb der EU verarbeiten. Die App zeigt das Bild den Mitgliedern deiner Listen. Technisch ist es nicht auf sie beschränkt: Auch andere angemeldete Personen können es abrufen, ebenso jeder, der die Internetadresse des Bildes kennt. Nimm also nur ein Bild, bei dem dich das nicht stört.</p>
@@ -92,10 +92,10 @@
     <li>für die Apple Watch: Namen und offene Artikel deiner Listen, übertragen über Apples Verbindung zwischen iPhone und Watch,</li>
     <li>für „Teilen“ aus anderen Apps: den geteilten Link, höchstens 5 Minuten lang in einer app-eigenen Zwischenablage.</li>
   </ul>
-  <p>Wenn du dich abmeldest oder dein Konto löschst, können davon Reste auf dem Gerät bleiben. Die meisten entfernst du, indem du die App löschst; Einträge im Schlüsselbund kann iOS auch danach noch behalten. Teile der App-Daten können in einer Geräte-Sicherung landen, die du selbst bei Apple eingerichtet hast; darauf haben wir keinen Zugriff.</p>
+  <p>Wenn du dich abmeldest oder dein Konto löschst, entfernt die App diese Daten vom iPhone, die Kopie deiner Listen beim nächsten Start. Einstellungen bleiben. Löschst du nur die App, ohne dich abzumelden, kann iOS Einträge im Schlüsselbund behalten. Teile der App-Daten können in einer Geräte-Sicherung landen, die du selbst bei Apple eingerichtet hast; darauf haben wir keinen Zugriff.</p>
 
   <h2>Rezept-Links</h2>
-  <p>Gibst du einen Link ein, teilst du ihn mit der App oder scannst du einen QR-Code mit Link, ruft dein Gerät die Webseite direkt ab, um Zutaten zu finden. Der Betreiber der Website erfährt dabei wie bei einem Besuch im Browser deine IP-Adresse, die aufgerufene Seite und die Spracheinstellung. Die App meldet sich mit der Kennung eines gewöhnlichen Desktop-Browsers. Setzt die Website Cookies, kann die App sie auf dem Gerät speichern und beim nächsten Abruf dorthin zurücksenden. Deinen Namen, deine E-Mail-Adresse und deine Konto-ID sendet sie nicht mit.</p>
+  <p>Gibst du einen Link ein, teilst du ihn mit der App oder scannst du einen QR-Code mit Link, ruft dein Gerät die Webseite direkt ab, um Zutaten zu finden. Der Betreiber der Website erfährt dabei wie bei einem Besuch im Browser deine IP-Adresse, die aufgerufene Seite und die Spracheinstellung. Die App meldet sich mit der Kennung von Safari auf dem iPhone. Cookies speichert sie dabei nicht. Deinen Namen, deine E-Mail-Adresse und deine Konto-ID sendet sie nicht mit.</p>
   <p>Den Inhalt der Seite wertet dein Gerät aus. Für den Abruf selbst gilt die Datenschutzerklärung der Website.</p>
 
   <h2>Verbindungsdaten</h2>
@@ -133,7 +133,7 @@
   <ul>
     <li><strong>Konto, Profil und Einträge in den Verzeichnissen:</strong> bis dein Konto gelöscht wird. Änderst du deinen Benutzernamen, wird der alte Eintrag entfernt.</li>
     <li><strong>Artikel und Listen:</strong> bis ein Mitglied den Artikel löscht oder die Liste gelöscht wird.</li>
-    <li><strong>Einladungen und Beitrittscodes:</strong> auch erledigte oder abgelaufene, bis das Konto der Person gelöscht wird, von der sie stammen.</li>
+    <li><strong>Einladungen und Beitrittscodes:</strong> auch erledigte oder abgelaufene, bis das Konto der Person gelöscht wird, von der sie stammen oder an die sie gerichtet sind.</li>
     <li><strong>Inaktive Konten:</strong> Nutzt du dein Konto 24 Monate lang nicht, löschen wir es. Das gilt auch für Gastkonten. Löschst du nur die App, bleiben deine Daten bis dahin auf dem Server.</li>
     <li><strong>Nach einer Kontolöschung</strong> entfernt Google die Daten des Anmeldekontos laut eigener Angabe innerhalb von 180 Tagen auch aus seinen Sicherungssystemen.</li>
     <li><strong>E-Mails an uns</strong> löschen wir, sobald wir sie für dein Anliegen nicht mehr brauchen.</li>
@@ -145,19 +145,18 @@
     <li>dein Profil, dein Profilbild, deine Einträge in den Verzeichnissen und dein Anmeldekonto,</li>
     <li><strong>alle Listen, die dir gehören, mit allen Artikeln und für alle Mitglieder,</strong></li>
     <li>deine Mitgliedschaft in den Listen anderer,</li>
-    <li>Einladungen, die du verschickt hast, und deine Beitrittscodes.</li>
+    <li>Einladungen, die du verschickt oder erhalten hast, und deine Beitrittscodes.</li>
   </ul>
   <p>Bestehen bleiben:</p>
   <ul>
     <li>Artikel, die du in Listen anderer eingetragen hast, mit deiner bisherigen Konto-ID, die dann zu keinem Profil mehr führt,</li>
     <li>Kopien, die Mitglieder in eigene Listen übernommen haben,</li>
-    <li>Einladungen, die andere an dich geschickt haben, gegebenenfalls mit deinem Benutzernamen,</li>
-    <li>E-Mails, die du uns geschickt hast, und Reste auf deinem Gerät, wie oben beschrieben.</li>
+    <li>E-Mails, die du uns geschickt hast.</li>
   </ul>
   <p>Auch diese Daten auf unseren Servern löschen wir auf deine Bitte, soweit du einen Anspruch darauf hast. Schreib uns am besten <strong>vor</strong> der Löschung, danach lassen sie sich dir kaum noch zuordnen. Kannst du die App nicht mehr öffnen, schreib uns an <a href="mailto:inesgolubapps@gmail.com">inesgolubapps@gmail.com</a> und nenne deinen Benutzernamen oder die E-Mail-Adresse deines Kontos.</p>
 
   <h2>Daten exportieren</h2>
-  <p>Unter <strong>Einstellungen → Meine Daten exportieren</strong> erhältst du eine JSON-Datei mit deinem Profil, deiner Zustimmung zu den Nutzungsbedingungen (mit der dabei geltenden Fassung dieser Erklärung), deinen Listen und Artikeln, deinen Mitgliedschaften mit den Artikeln, die du dort hinzugefügt hast, deinen verschickten Einladungen und deinen Beitrittscodes. Möchtest du eine vollständige Auskunft, schreib uns.</p>
+  <p>Unter <strong>Einstellungen → Meine Daten exportieren</strong> erhältst du eine JSON-Datei mit deinem Profil mit dem Tag der letzten Nutzung, deiner Zustimmung zu den Nutzungsbedingungen (mit der dabei geltenden Fassung dieser Erklärung), deinen Listen und Artikeln, deinen Mitgliedschaften mit den Artikeln, die du dort hinzugefügt hast, deinen verschickten und erhaltenen Einladungen und deinen Beitrittscodes. Möchtest du eine vollständige Auskunft, schreib uns.</p>
 
   <h2>Keine automatisierten Entscheidungen</h2>
   <p>Wir treffen keine automatisierten Entscheidungen im Sinne von Art. 22 DSGVO und bilden keine Profile über dich.</p>
