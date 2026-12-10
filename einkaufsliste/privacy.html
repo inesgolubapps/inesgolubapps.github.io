@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Einkaufsliste Privacy Policy — Tickwork</title>
+<meta name="description" content="How the app Einkaufsliste handles your data: account, shared lists, invitations, recipe links, deletion and export.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="site">
+    <a class="mark" href="/">Tickwork</a>
+    <span class="tag">Einkaufsliste · iPhone &amp; Apple Watch</span>
+  </header>
+
+  <h1>Einkaufsliste Privacy Policy</h1>
+  <p class="updated">Version 1.1 · Last updated: 10 December 2026 · <a href="datenschutz.html">Deutsche Fassung</a> · <a href="terms.html">Terms of Service</a></p>
+
+  <p>This policy covers the app <strong>Einkaufsliste</strong> (also “AInkaufsliste”) on iPhone, its widget and its Apple Watch app. So that you can share lists with others, we store data on servers. This page explains what that data is, who can see it and how to delete it. Anything not covered here — this website itself, for example — is governed by our <a href="../privacy.html">general privacy policy</a>.</p>
+  <p>This policy informs you as required by Art. 13 and 14 GDPR. Confirming it in the app is not consent to any data processing.</p>
+
+  <h2>Controller</h2>
+  <p>Ines Golub (trading as Tickwork), Germany. Contact: <a href="mailto:inesgolubapps@gmail.com">inesgolubapps@gmail.com</a>. Full postal details are listed in the <a href="../impressum.html">Impressum</a>.</p>
+
+  <h2>In short</h2>
+  <div class="card">
+    <ul>
+      <li>You can use the app as a guest without an e-mail address, or create an account with an e-mail address and password.</li>
+      <li>Your lists are stored with Google Firebase in a database in Frankfurt, Germany. Google processes sign-in in the United States.</li>
+      <li>People who share a list with you see your display name, your username, your profile picture and everything in the list. They do not see your e-mail address.</li>
+      <li>Text recognition, AI and translation run on your device.</li>
+      <li>There are no ads, no analytics tools and no tracking.</li>
+      <li>You can delete your account under <strong>Settings → Delete Account</strong>. Lists you created then disappear for all other members as well.</li>
+    </ul>
+  </div>
+
+  <h2>Account and profile</h2>
+
+  <h3>Using the app as a guest</h3>
+  <p>If you tap <strong>Continue without account</strong>, the app creates a guest account with a random account ID in Firebase Authentication. It does not ask for an e-mail address. This is not fully anonymous: the account ID links your profile, your lists and your invitations. You can add an e-mail address and password later under <strong>Settings → Secure Account</strong>.</p>
+
+  <h3>Account with an e-mail address</h3>
+  <p>If you create an account, Firebase Authentication processes your e-mail address, your password, your account ID, when the account was created and last signed in, and whether you have confirmed the address. We cannot see your password. We only send e-mails that belong to the account: to confirm the address and to reset the password. We do not send you advertising.</p>
+
+  <h3>Profile</h3>
+  <p>Guests, too, choose a display name and a username; neither has to be your real name. In your profile we also store when it was created, your e-mail address if you registered with one, and which version of the Terms of Service and of this policy you confirmed and when. Other people cannot retrieve this profile. What members of your lists see is described <a href="#members">below</a>.</p>
+
+  <h3>Profile picture (optional)</h3>
+  <p>If you upload a profile picture, the app scales it down and stores it with Google in Cloud Storage for Firebase. Google may also process it outside the EU. The app shows the picture to members of your lists. Technically it is not limited to them: other signed-in people can retrieve it as well, and so can anyone who knows the picture's web address. Please only use a picture you are comfortable with on those terms.</p>
+
+  <h2>Lists and items</h2>
+  <p>We store your lists in Cloud Firestore, a Google Firebase database in Frankfurt, Germany. A list consists of its name, its members, who owns it, and when it was created and changed. An item consists of its name, quantity, category, note and origin (such as the name of a recipe), whether it is done, who added it and when, and its position in the list.</p>
+  <p>The data is encrypted in transit but not end-to-end encrypted. We are technically able to access it, and do so only where necessary: to help you, fix an error, review a report or comply with a legal obligation. Shopping can also reveal something about you, for example about your health or beliefs. We draw no such conclusions. Please only enter what the members of the list may know.</p>
+
+  <h3 id="members">What members of your lists see</h3>
+  <ul>
+    <li>your display name, your username and your profile picture,</li>
+    <li>whether you own the list or are a member,</li>
+    <li>all items with quantities, notes and whether they are done.</li>
+  </ul>
+  <p>Technically, the list data also contains your account ID and, for each item, the account ID of the person who added it. It does not contain your e-mail address. All members can change and delete items and copy them to lists of their own. Anyone who is not a member cannot retrieve the list.</p>
+
+  <h2>Invitations</h2>
+
+  <h3>By username or e-mail address</h3>
+  <p>If you invite someone, we store the list and its name, your account ID and username, the account ID of the person invited, their username (if that is what you entered), the time, and whether the invitation was accepted. The person invited sees your username and the name of the list. If you enter an e-mail address, your device converts it into a check value and searches only with that; we do not store the address you entered.</p>
+
+  <h3>How others find you</h3>
+  <p>So that invitations arrive, we keep two directories: one maps usernames to account IDs, the other maps check values of e-mail addresses (SHA-256 hashes) to account IDs. Anyone who is signed in, including as a guest, and already knows your username or e-mail address can use them to find out whether an account exists for it, and receives the account ID. The directories cannot be browsed.</p>
+  <p>The check value is not anonymous: anyone who knows your e-mail address can calculate it themselves. We therefore treat it as personal data. As a guest you have no entry in the e-mail directory.</p>
+
+  <h3>By QR code or link</h3>
+  <p>When you open <strong>Share</strong> for a list, the app creates a join code that is valid for 7 days. For this we store the list and its name, your account ID, the time and the expiry date. Anyone who has the code or link can join the list. Only pass it on to people you want to show the list to.</p>
+
+  <h2>What happens on your device</h2>
+
+  <h3>Photos, text recognition, AI and translation</h3>
+  <p>If you photograph a shopping list or pick an image, your device recognises the text itself. Splitting it into items — with Apple Intelligence where available — and translating it also happen on the device. The app does not store photos used for text recognition and does not send them to anyone. All that reaches us are the items that end up in the list.</p>
+  <p>For translations, iOS may download language packs from Apple; Apple then receives the usual connection data. The app uses the camera only with your permission. When you pick a photo, it sees only the picture you choose, and it reads images from the clipboard only when you paste them.</p>
+
+  <h3>Siri and Shortcuts</h3>
+  <p>If you use the app through Siri or Shortcuts, Apple processes your input under its own rules. The app only receives the command.</p>
+
+  <h3>Data stored on the device</h3>
+  <p>On the device, the app stores what it needs for the functions you use (Section 25(2) no. 2 of the German TDDDG):</p>
+  <ul>
+    <li>your sign-in and a copy of your lists, so that the app also works offline,</li>
+    <li>settings and the last 20 QR codes you created from single items,</li>
+    <li>for the widget: the name of the list you opened last, up to 20 open items and sign-in keys so that you can tick items off in the widget. All of this is kept in this device's keychain,</li>
+    <li>for the Apple Watch: names and open items of your lists, transferred over Apple's connection between iPhone and Watch,</li>
+    <li>for “Share” from other apps: the shared link, for no more than 5 minutes in a clipboard of the app's own.</li>
+  </ul>
+  <p>If you sign out or delete your account, remnants of this may stay on the device. You remove most of them by deleting the app; iOS may keep keychain entries even after that. Parts of the app's data may end up in a device backup you have set up yourself with Apple; we have no access to that.</p>
+
+  <h2>Recipe links</h2>
+  <p>If you enter a link, share one with the app or scan a QR code containing one, your device fetches the web page directly to find ingredients. As with a visit in a browser, the operator of the website learns your IP address, the page requested and the language setting. The app identifies itself as an ordinary desktop browser. If the website sets cookies, the app may store them on the device and send them back to it on the next request. It does not send your name, your e-mail address or your account ID.</p>
+  <p>The content of the page is analysed on your device. The request itself is governed by the website's privacy policy.</p>
+
+  <h2>Connection data</h2>
+  <p>With every connection, Google processes technically necessary data such as your IP address and details of your device and app version in order to deliver the services and prevent abuse. We do not store your IP address in the database ourselves and do not analyse it. According to Google, Firebase Authentication logs IP addresses for a few weeks.</p>
+  <p>The legal texts in the app, including this page, are loaded from this website. What GitHub processes in doing so is described in the <a href="../privacy.html">general privacy policy</a>.</p>
+
+  <h2>No ads, no analytics</h2>
+  <p>Einkaufsliste contains no advertising, no analytics and no crash-reporting tool, and we do not sell data. If you have allowed sharing analytics with developers in the iOS settings, Apple provides us with aggregated crash and usage reports that do not identify you.</p>
+
+  <h2>E-mails to us</h2>
+  <p>If you write to us, we receive the content of your e-mail and your sender address. We use both only to handle your request. The mailbox is hosted by Google (Gmail).</p>
+
+  <h2>Purposes and legal bases</h2>
+  <ul>
+    <li><strong>Account, profile, lists, invitations including the directories, join codes, recipe links, widget, watch and data export:</strong> these are the functions of the app. The legal basis is the performance of the user agreement (Art. 6(1)(b) GDPR).</li>
+    <li><strong>Record of which version of the Terms of Service and of this policy you confirmed and when:</strong> our legitimate interest in being able to prove this (Art. 6(1)(f) GDPR).</li>
+    <li><strong>Connection data, security and review of reports:</strong> our legitimate interest in a secure service protected against abuse (Art. 6(1)(f) GDPR); where the law requires us to act, that obligation (Art. 6(1)(c) GDPR).</li>
+    <li><strong>Information about you that others write in their lists, and invitations to you:</strong> those people's legitimate interest in using the app and our interest in providing it to them (Art. 6(1)(f) GDPR).</li>
+    <li><strong>E-mails to us:</strong> our legitimate interest in answering them (Art. 6(1)(f) GDPR), or the user agreement where they concern it (point (b)). If you exercise data protection rights, we comply with a legal obligation (point (c)).</li>
+  </ul>
+
+  <h2>Do you have to provide data?</h2>
+  <p>Not by law. Without a display name and a username, however, you cannot use the app, and for an account with an e-mail address we need the address and a password. Profile picture, camera and photo access, recipe links and invitations are optional.</p>
+
+  <h2>Recipients and transfers outside the EU</h2>
+  <ul>
+    <li><strong>Google (Firebase and Gmail)</strong> processes the app's data on our behalf. The database with profiles, lists and invitations is located in Frankfurt, Germany. Google runs Firebase Authentication only in the United States. The transfer is based on the EU–US Data Privacy Framework and, where that does not apply, on the EU standard contractual clauses that form part of Google's <a href="https://firebase.google.com/terms/data-processing-terms" rel="noopener">data processing terms</a>. See the <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy overview</a>.</li>
+    <li><strong>Members of your lists and people you invite</strong> see the data described above.</li>
+    <li><strong>Apple</strong> receives data as a controller in its own right if you use the App Store, Siri or translation. <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's privacy policy</a> applies.</li>
+    <li><strong>Websites</strong> whose links you import receive the data described under “Recipe links”. They may also be located outside the EU.</li>
+    <li><strong>GitHub</strong> delivers the legal texts.</li>
+  </ul>
+
+  <h2>How long we keep data</h2>
+  <ul>
+    <li><strong>Account, profile and directory entries:</strong> until you delete your account. If you change your username, the old entry is removed.</li>
+    <li><strong>Items and lists:</strong> until a member deletes the item or the list is deleted.</li>
+    <li><strong>Invitations and join codes:</strong> including completed or expired ones, until the person they came from deletes their account.</li>
+    <li><strong>Inactive accounts:</strong> we currently do not delete them automatically, and that includes guest accounts. If you only delete the app, your data stays on the server.</li>
+    <li><strong>After an account is deleted</strong>, Google states that it removes the sign-in account's data from its backup systems as well within 180 days.</li>
+    <li><strong>E-mails to us</strong> are deleted as soon as we no longer need them for your request.</li>
+  </ul>
+
+  <h2 id="delete">Deleting your account</h2>
+  <p>You can remove your account yourself under <strong>Settings → Delete Account</strong>. With an e-mail account, you must have signed in shortly before; otherwise the app asks you to sign out and back in. As a guest, you also delete your account when you sign out. The following is deleted:</p>
+  <ul>
+    <li>your profile, your profile picture, your directory entries and your sign-in account,</li>
+    <li><strong>all lists you own, with all items and for all members,</strong></li>
+    <li>your membership in other people's lists,</li>
+    <li>invitations you sent and your join codes.</li>
+  </ul>
+  <p>The following remains:</p>
+  <ul>
+    <li>items you added to other people's lists, with your former account ID, which then no longer leads to a profile,</li>
+    <li>copies members have taken into lists of their own,</li>
+    <li>invitations others sent to you, where applicable with your username,</li>
+    <li>e-mails you have sent us, and remnants on your device as described above.</li>
+  </ul>
+  <p>We also delete this data from our servers at your request where you are entitled to that. Please write to us <strong>before</strong> deleting your account if you can; afterwards it can hardly be attributed to you any more. If you can no longer open the app, write to <a href="mailto:inesgolubapps@gmail.com">inesgolubapps@gmail.com</a> and give your username or the e-mail address of your account.</p>
+
+  <h2>Exporting your data</h2>
+  <p>Under <strong>Settings → Export My Data</strong> you receive a JSON file with your profile, your confirmation of the legal texts, your lists and items, your memberships with the items you added there, the invitations you sent and your join codes. If you would like complete information about your data, write to us.</p>
+
+  <h2>No automated decisions</h2>
+  <p>We make no automated decisions within the meaning of Art. 22 GDPR and build no profiles of you.</p>
+
+  <h2>Children</h2>
+  <p>Like our other apps, Einkaufsliste is not directed at children under 13, and we do not knowingly collect personal data from them. If we learn that a younger child has an account, we delete it.</p>
+
+  <h2>Your rights</h2>
+  <p>Under the GDPR you have the right to access (Art. 15), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18) and data portability (Art. 20). To exercise them, write to <a href="mailto:inesgolubapps@gmail.com">inesgolubapps@gmail.com</a> and, if possible, include your username so we can find your data.</p>
+  <div class="card">
+    <p><strong>Right to object (Art. 21):</strong> where we process data on the basis of a legitimate interest, you may object at any time on grounds relating to your particular situation. An e-mail is enough.</p>
+  </div>
+  <p>You may also lodge a complaint with a data protection supervisory authority, for example where you live. The authority responsible for us is <a href="https://datenschutz-hamburg.de/" rel="noopener">Der Hamburgische Beauftragte für Datenschutz und Informationsfreiheit</a> (the Hamburg data protection authority), Ludwig-Erhard-Straße 22, 20459 Hamburg, Germany.</p>
+
+  <h2>Changes</h2>
+  <p>We update this policy when Einkaufsliste or the services it uses change, before any new processing begins. The app points out significant changes to you. The version and date at the top show the current state.</p>
+
+  <footer class="site">
+    <span>© 2026 Tickwork · Ines Golub</span>
+    <a href="../index.html">Home</a>
+    <a href="terms.html">Terms of Service</a>
+    <a href="datenschutz.html">Datenschutz</a>
+    <a href="../impressum.html">Impressum</a>
+  </footer>
+
+</div>
+</body>
+</html>
